@@ -1,0 +1,6 @@
+data/db/
+data/vectors/
+.env
+.env.*
+*.env
+tsconfig.tsbuildinfo
